@@ -1,0 +1,3 @@
+openai==1.109.1
+dotenv
+agents==1.4.0
